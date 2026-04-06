@@ -40,7 +40,7 @@ This is my **public portfolio account** — where I share projects, experiments,
 
 ## 📌 Featured Project
 
-### [RunDoc](https://github.com/maypress/RunDoc)
+### See in my pin's!
 
 **Executable documentation that never lies.**  
 A CLI tool that runs code blocks from Markdown files and validates their output. Keep your READMEs, tutorials, and docs always up to date.
